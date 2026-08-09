@@ -65,7 +65,7 @@
 
 ## 🌐 Connect With Me  
 <p align="center">
-  <a href="https://www.linkedin.com/in/deepak-kumar-a8933a260/">
+  <a href="https://www.linkedin.com/in/lalit-kumar-a20797270">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="https://github.com/Lalit-Kuma">
@@ -74,6 +74,6 @@
  
 </p>
 
-⭐️ From [deepak123456922](https://github.com/deepak123456922)
+⭐️ From [Lalit-Kuma](https://github.com/Lalit-Kuma)
 
 ⭐ *Actively looking for .NET Developer (Fresher) opportunities*
